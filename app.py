@@ -25,7 +25,7 @@ from modules.variance_engine import (
 
 load_dotenv()
 GROQ_API_KEY = os.getenv("GROQ_API_KEY") or st.secrets.get("GROQ_API_KEY", "")
-WATERMARK_TEXT = "Akutansi Keuangan Publik • Aiko Adonia"
+WATERMARK_TEXT = "Akutansi Keuangan Publik • Aiko Adonia & Rika Afriant"
 
 st.set_page_config(
     page_title="FINOVA INTELLIGENCE | Financial Variance & AI Suite",
